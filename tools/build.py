@@ -202,7 +202,6 @@ def build():
         href = f"posts/{p['slug']}.html"
         cards.append(f"""
 <div class="card">
-<div class="meta">{p['date']} · {html.escape(str(p['title']))[:0]}</div>
 <h2><a href="{href}">{html.escape(p['title'])}</a></h2>
 <div class="meta">{p['date']}</div>
 <p>{html.escape(p.get('summary', ''))}</p>
