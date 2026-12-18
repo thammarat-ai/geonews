@@ -5,6 +5,12 @@
 <description>ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง</description>
 <language>th</language>
 <item>
+<title>ข่าวดีวันนี้: ชุดข้อมูลกล้องอีเวนต์สเตอริโอสำหรับรถขับเอง, สอน diffusion ให้เข้าใจเรขาคณิตการวัด และชุดข้อมูลภาพระเบิดนิวเคลียร์ที่ติดป้ายกำกับ</title>
+<link>https://thammarat-ai.github.io/geonews/posts/2026-12-18-spectra-geometry-priors-anuc.html</link>
+<guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-18-spectra-geometry-priors-anuc.html</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<description>วันนี้ชวนอ่าน 3 เรื่อง: SPECTRA ชุดข้อมูลกล้องอีเวนต์แบบสเตอริโอพร้อม LiDAR และ GNSS/INS สำหรับการรับรู้ของรถขับเอง, งานวิจัยที่สอน diffusion prior ให้ใช้เรขาคณิตการวัดจริงแก้ inverse problem ได้ใน 5 ขั้น และ ANuC ชุดข้อมูล 896 ภาพเมฆนิวเคลียร์จาก 113 ฟิล์มพร้อมป้ายกำกับที่ช่วยฝึก object detector ได้ถึง mAP50:95 = 0.761</description>
+</item><item>
 <title>ข่าวดีวันนี้: ภาพแรกจากกล้องโทรทรรศน์ Roman, เอเจนต์ซ่อมภาพถ่ายจากอวกาศ และ AI สร้างโลก 3 มิติ</title>
 <link>https://thammarat-ai.github.io/geonews/posts/2026-12-17-remote-sensing-restoration.html</link>
 <guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-17-remote-sensing-restoration.html</guid>
