@@ -5,6 +5,12 @@
 <description>ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง</description>
 <language>th</language>
 <item>
+<title>ข่าวดีวันนี้: NASA ยิงโควอนตัมจากเครื่องบินลงสถานีภาคพื้น, Gemini ช่วยพิสูจน์ทฤษฎีคณิตศาสตร์หลายข้อ และ Terra ส่งภาพสุดท้ายหลังสำรวจโลก 27 ปี</title>
+<link>https://thammarat-ai.github.io/geonews/posts/2026-12-20-quantum-skies-gemini-proofs-terra.html</link>
+<guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-20-quantum-skies-gemini-proofs-terra.html</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+<description>เช้านี้ชวนอ่าน 3 เรื่อง: NASA ทดสอบส่งโฟตอนเดี่ยวระหว่างเครื่องบินกับสถานีภาคพื้นเป็นครั้งแรกในสหรัฐฯ, ระบบหลายเอเจนต์ Cogentic ที่สร้างบน Gemini ช่วยพิสูจน์ข้อคาดการณ์ทางคณิตศาสตร์และวิทยาการคอมพิวเตอร์หลายข้อ และดาวเทียม Terra ถ่ายภาพชุดสุดท้ายของปากแม่น้ำมิสซิสซิปปี ปิดฉากการสำรวจโลกเกือบ 27 ปี</description>
+</item><item>
 <title>ข่าวดีวันนี้: EarthDataBench ทดสอบเอเจนต์ LLM ผลิตข้อมูลโลก, CloudCLIP จับตำแหน่งภาพด้วย LiDAR และ RigiTree สร้างเมือง 4 มิติจากกล้องหลายตัว</title>
 <link>https://thammarat-ai.github.io/geonews/posts/2026-12-19-earthdatabench-cloudclip-rigitree.html</link>
 <guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-19-earthdatabench-cloudclip-rigitree.html</guid>
