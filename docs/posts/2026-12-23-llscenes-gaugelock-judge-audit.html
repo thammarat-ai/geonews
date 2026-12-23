@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ข่าวดีวันนี้: LLScenes ชุดฉาก 3 มิติ 2,000 ฉากที่เอเจนต์เขียนโค้ดสร้างเอง, GaugeLock-GS รับประกันระยะคลาดเคลื่อนของ Gaussian Splatting และการตรวจความน่าเชื่อถือของ LLM-as-a-Judge</title>
+<meta name="description" content="ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง">
+<meta property="og:title" content="ข่าวดีวันนี้: LLScenes ชุดฉาก 3 มิติ 2,000 ฉากที่เอเจนต์เขียนโค้ดสร้างเอง, GaugeLock-GS รับประกันระยะคลาดเคลื่อนของ Gaussian Splatting และการตรวจความน่าเชื่อถือของ LLM-as-a-Judge">
+<meta property="og:description" content="ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง">
+<link rel="alternate" type="application/rss+xml" title="Geonews — ข่าวดีวันละข่าว" href="../feed.xml">
+<style>:root { --bg:#0d1117; --panel:#161b22; --line:#30363d; --fg:#c9d1d9; --muted:#8b949e; --accent:#2E90FA; --title:#e6edf3; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font: 17px/1.7 -apple-system, "Segoe UI", "Noto Sans Thai", "Sarabun", sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 820px; margin: 0 auto; padding: 28px 20px 64px; }
+header.site { border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 28px; }
+header.site h1 { margin: 0 0 6px; font-size: 30px; color: var(--title); letter-spacing: -.2px; }
+header.site p { margin: 0; color: var(--muted); }
+nav a { margin-right: 14px; font-size: 14px; color: var(--muted); }
+nav { margin-top: 10px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin: 0 0 18px; }
+.card h2 { margin: 0 0 6px; font-size: 21px; line-height: 1.4; }
+.card h2 a { color: var(--title); }
+.meta { color: var(--muted); font-size: 13.5px; margin-bottom: 8px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.tag { font-size: 12px; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.t-cs { color:#79c0ff; border-color:#1f4a7a; }
+.t-gis { color:#7ee787; border-color:#1d5227; }
+.t-geoai { color:#d2a8ff; border-color:#4a2d78; }
+.t-rs { color:#ffa657; border-color:#6b3c12; }
+article.post h1 { color: var(--title); font-size: 28px; line-height: 1.35; margin: 0 0 6px; }
+article.post h2 { color: var(--title); font-size: 21px; margin-top: 30px; }
+article.post h3 { color: var(--title); font-size: 18px; }
+article.post blockquote { margin: 14px 0; padding: 8px 16px; border-left: 3px solid var(--accent); background: #11161d; border-radius: 0 8px 8px 0; }
+article.post code { background:#1f242c; padding:1px 5px; border-radius:4px; font-size:.92em; }
+.sources { margin-top: 34px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 14.5px; }
+.sources h3 { margin: 0 0 8px; color: var(--title); }
+.sources ol { margin: 0; padding-left: 20px; }
+.sources li { margin-bottom: 4px; }
+footer.site { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+@media (max-width: 600px) { .wrap { padding: 20px 14px 48px; } header.site h1 { font-size: 26px; } }</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+<h1><a href="../index.html" style="color:inherit">🌏 Geonews — ข่าวดีวันละข่าว</a></h1>
+<p>ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง</p>
+<nav><a href="../index.html">หน้าแรก</a><a href="../feed.xml">RSS</a><a href="https://github.com/thammarat-ai/geonews">GitHub</a></nav>
+</header>
+<main><article class="post">
+<div class="meta">2026-12-23 · <a href="../index.html">← กลับหน้าแรก</a></div>
+<h1>ข่าวดีวันนี้: LLScenes ชุดฉาก 3 มิติ 2,000 ฉากที่เอเจนต์เขียนโค้ดสร้างเอง, GaugeLock-GS รับประกันระยะคลาดเคลื่อนของ Gaussian Splatting และการตรวจความน่าเชื่อถือของ LLM-as-a-Judge</h1>
+<div class="tags"><span class="tag t-geoai">GeoAI</span><span class="tag t-rs">Remote Sensing</span><span class="tag t-cs">CS</span><span class="tag t-gis">GIS</span></div>
+<p class="meta">เช้านี้ชวนอ่าน 3 เรื่อง: LLScenes ชุดฉาก 3 มิติที่แก้ไขได้ 2,000 ฉาก ซึ่งสร้างจากภาพสแกนจริงด้วยเอเจนต์เขียนโค้ด, GaugeLock-GS ใส่ขีดจำกัดระยะคลาดเคลื่อนให้ anchor ของ Gaussian Splatting พร้อมวิเคราะห์ต้นทุนที่แลกกับความคมของภาพ และงานตรวจว่าคำตัดสินของ LLM ในบทบาทผู้ตัดสินนั้นเชื่อถือได้แค่ไหน</p>
+<p>เช้าวันพุธนี้พี่เป็ดคัดข่าวดีด้าน GeoAI, Remote Sensing และ CS มาสามเรื่อง โดยเปิดอ่านบทคัดย่อฉบับเต็มจาก arXiv ทุกเรื่อง เป็นชุดฉาก 3 มิติที่เอเจนต์เขียนโค้ดสร้างจากภาพสแกนจริง วิธีคุมไม่ให้ Gaussian Splatting ขยับจุดยึดทางเรขาคณิตเกินกำหนด และการตรวจว่าคำตัดสินของ LLM ในบทบาทผู้ตัดสินสนับสนุนข้ออ้างเรื่องระบบดีขึ้นได้จริงหรือไม่</p>
+<h2>1. LLScenes: ฉาก 3 มิติ 2,000 ฉากที่เอเจนต์เขียนโค้ดสร้างจากภาพสแกนจริง</h2>
+<p>ทีมวิจัย Yuheng Liu, Yuelin Xin, Baihan Yang, Chen Wang, Xin Lin, Tiexin Li และ Xinke Li ลงบทความ arXiv 2612.34577 (LLLab Technical Report, 9 หน้า 6 ภาพ) เมื่อ 21 ธันวาคม 2026 นำเสนอ LLScenes ชุดฉาก 3 มิติที่แก้ไขได้ สร้างขึ้นจากภาพของสภาพแวดล้อมจริง รุ่นแรกมี 1,000 ฉากกลางแจ้งจาก DL3DV และ 1,000 ฉากในอาคารจาก ScanNet++ ฉากเหล่านี้ไม่ใช่แค่ point cloud หรือ mesh ที่ดูได้อย่างเดียว แต่เป็นโปรเจกต์ Blender ที่ยังเก็บเส้นทางกล้องไว้พร้อมกับเรขาคณิต วัสดุ และแสง ทำให้เป็นจุดเริ่มต้นสำหรับการจำลองทางกายภาพได้</p>
+<p>วิธีสร้างคือให้ coding agent ประมาณ layout จากหลายมุมมอง แล้วเขียนโค้ด Python เพื่อสร้างเรขาคณิต กำหนดวัสดุ และตั้งแสง จากนั้นเรนเดอร์ฉากจากมุมกล้องเดิมแล้วเทียบกับภาพต้นฉบับเพื่อนำไปปรับแก้รอบถัดไป ทีมตรวจทุกฉากด้วยมือก่อนเผยแพร่ ขั้นตอนนี้ทำให้ผู้ใช้แก้ทีละวัตถุ เพิ่มข้อต่อ (joint) และสมบัติทางกายภาพ แล้วเรนเดอร์ผลการเปลี่ยนแปลงจากมุมมองเดิมได้</p>
+<p>ข้อคิดสำหรับคนทำงานด้าน GIS และ GeoAI คือการสร้างฉาก 3 มิติที่ใช้ต่อได้ไม่ได้จบที่ความคมของภาพ แต่ต้องมีโครงสร้างที่แก้ไขได้และมีข้อมูลกล้องที่ตรวจสอบย้อนกลับได้ วิธีที่เอเจนต์เขียนโค้ดแล้ววัดผลเทียบภาพจริงเป็นตัวอย่างของการใช้โมเดลภาษาช่วยงาน pipeline ข้อมูลเชิงพื้นที่</p>
+<p>_Links: <a href="https://arxiv.org/abs/2612.34577" rel="noopener" target="_blank">arXiv:2612.34577</a>_</p>
+<h2>2. GaugeLock-GS: รับประกันระยะคลาดเคลื่อนใน Gaussian Splatting พร้อมบอกว่าคุ้มหรือไม่</h2>
+<p>Fariborz Taherkhani ลงบทความ arXiv 2612.32745 เมื่อ 16 ธันวาคม 2026 ตั้งข้อสังเกตว่า Gaussian Splatting ถูกฟิตทับบนเรขาคณิตที่วัดแยกจาก multi-view stereo, LiDAR หรือการสำรวจ แต่การปรับให้ภาพสวยขึ้นมักขยับเรขาคณิตนั้นไปด้วยโดยไม่บอก งานนี้จึงศึกษา "hard geometric tolerances" โดยให้ทุก surfel มี anchor ถาวร และหลังการอัปเดตทุกครั้ง ตำแหน่งศูนย์กลางถูกฉายกลับเข้าชุดที่กำหนดไว้ด้วยรัศมี rho เดียว ซึ่งครอบคลุมตั้งแต่การล็อกเป๊ะ การปรับได้แบบมีขอบเขต ไปจนถึงการปล่อยอิสระ</p>
+<p>ผลเชิงทฤษฎีที่ได้คือ เมื่อเส้นปกติของ surfel ถูกตรึง ทุกจุด median depth ที่เรนเดอร์ออกมาจะอยู่ภายในระยะ rho จากระนาบสัมผัสของ anchor ต้นทาง ทำให้สร้างงบความคลาดเคลื่อน (error budget) ของพื้นผิวที่เรนเดอร์ได้ และในแบบจำลองอุดมคติที่เรียบเนียน ค่า gradient norm ต่อ anchor คือ shadow price ลำดับแรกของความทนทาน ขณะที่โทษแบบ soft ควบคุมการเคลื่อนที่ทั่วไปได้แต่ไม่ควบคุมกรณีแย่สุด</p>
+<p>การทดลอง 40k steps บน 7 ฉาก DTU วัดการแลกเปลี่ยนนี้ชัดเจน: ศูนย์กลางแบบอิสระได้ PSNR บนข้อมูล held-out เพิ่ม 0.65 dB เทียบกับการล็อกเป๊ะ แต่ทำให้ center-support error เพิ่ม 75% และ mesh error จากตัวสกัดทั่วไปเพิ่ม 22% ขณะที่ความทนทาน 0.10 มม. ซื้อ PSNR ได้ 12% ของส่วนเพิ่มนั้นในต้นทุน support แค่ 2% ส่วนโทษแบบ soft ที่ตั้งให้ median การขยับเท่ากันกลับทำให้บางจุดเลื่อนไปถึง 17–21 มม. และข้อดีของการล็อกจะลดลงเมื่อข้อมูลอ้างอิงแย่ลง โดยฉากเดียวที่ศูนย์กลางอิสระให้ mesh ดีกว่าเป็นฉากที่มี anchor แม่นยำน้อยที่สุด</p>
+<p>สำหรับคนทำงานด้าน Remote Sensing และ GIS ข้อคิดคือ อย่าดูแค่ภาพเรนเดอร์สวย แต่ต้องรู้ว่าเรขาคณิตเบี่ยงไปเท่าไรจากข้อมูลสำรวจเดิม และยอมให้เบี่ยงเท่าไรจึงจะรับได้</p>
+<p>_Links: <a href="https://arxiv.org/abs/2612.32745" rel="noopener" target="_blank">arXiv:2612.32745</a>_</p>
+<h2>3. From Claims to Evidence: คำตัดสินของ LLM ในบทบาทผู้ตัดสินเชื่อถือได้แค่ไหน</h2>
+<p>Leon Yang ลงบทความ arXiv 2612.34021 เมื่อ 21 ธันวาคม 2026 (5 หน้า 4 ตาราง เป็นการขยายวิเคราะห์จากสื่อการสอนที่รับเข้า NeurIPS 2026 Education Track) ตรวจสอบองค์ประกอบของการประเมินแบบจับคู่ (pairwise evaluation) ด้วยข้อมูลสังเคราะห์จากห้องเรียนแบบออฟไลน์ คำถามหลักคือ เมื่อโมเดลภาษาบอกว่าคำตอบหนึ่งดีกว่าอีกคำตอบหนึ่ง ข้อความนั้นสนับสนุนข้ออ้างว่าระบบดีขึ้นได้จริงหรือไม่</p>
+<p>การตรวจส่วนแรกถามว่าคำตัดสินที่สอดคล้องกันเองตรงตามเกณฑ์ที่ระบุหรือไม่ ผู้ตัดสินจำลองเลือกลำตอบเดียวกันทั้งสองลำดับการนำเสนอใน 9 จาก 12 คู่ทดสอบ แต่มีเพียง 1 ใน 9 คู่เท่านั้นที่ตรงกับเฉลยของสื่อการสอน และเมื่อบังคับให้ตัดสินเพิ่มอีกสามครั้งเพื่อยืนยันแต่ละคู่ เหลือเพียง 5 คู่ และยังตรงเฉลยแค่ 1 คู่ ตัวเลขนี้เตือนว่าความมั่นคงของคำตอบไม่เท่ากับความถูกต้อง</p>
+<p>ส่วนที่สองติดตามว่าเมื่อเปลี่ยนโปรโตคอล การเปรียบเทียบสองระบบบน 20 รายการเปลี่ยนไปอย่างไร ผู้ตัดสินเริ่มแรกชอบ B มากกว่า A ถึง 17 รายการ แต่โปรโตคอลที่ตรวจสอบแล้วให้ฝั่งละ 8 ชนะ เสมอ 2 และส่งให้คนตรวจ 2 รายการ ยอดรวมเปิดทางให้มีการสลับจาก B เป็น A ได้ 5–8 รายการ และเมื่อจับคู่คำตัดสินรายข้อพบว่าสลับจริง 5 รายการพอดี</p>
+<p>ผู้เขียนย้ำว่างานนี้ไม่ได้ประมาณประสิทธิภาพของโมเดลที่ใช้งานจริงหรือผลการเรียนรู้ แต่แสดงว่าการตรวจสอบ (audit) ควรรายงานว่าคำตัดสินใดอยู่รอดหลังการตรวจแต่ละชั้น และคำตัดสินรายข้อเปลี่ยนไปอย่างไรสำหรับคนที่ต้องนำผลประเมิน LLM ไปอ้างอิงตัดสินใจเรื่องระบบ</p>
+<p>_Links: <a href="https://arxiv.org/abs/2612.34021" rel="noopener" target="_blank">arXiv:2612.34021</a>_</p>
+<div class="sources"><h3>แหล่งที่มา</h3><ol><li><a href="https://arxiv.org/abs/2612.34577" rel="noopener" target="_blank">LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans</a> — <span class="meta">arXiv cs.CV</span></li><li><a href="https://arxiv.org/abs/2612.32745" rel="noopener" target="_blank">GaugeLock-GS: Certifying and Pricing Geometric Tolerances in Gaussian Splatting</a> — <span class="meta">arXiv cs.CV</span></li><li><a href="https://arxiv.org/abs/2612.34021" rel="noopener" target="_blank">From Claims to Evidence: Auditing the Reliability of LLM-as-a-Judge Evaluation</a> — <span class="meta">arXiv cs.CY</span></li></ol></div>
+</article></main>
+<footer class="site">By Thammarat Thamma · สร้างอัตโนมัติทุกวันโดยพี่เป็ด (WARROOM) · เนื้อหาคัดจากแหล่งข่าวสาธารณะ พร้อมลิงก์ต้นฉบับทุกเรื่อง</footer>
+</div>
+</body>
+</html>
