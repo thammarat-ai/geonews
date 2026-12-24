@@ -5,6 +5,12 @@
 <description>ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง</description>
 <language>th</language>
 <item>
+<title>ข่าวดีวันนี้: TRACE ตรวจจับการเปลี่ยนแปลงจากภาพดาวเทียมแบบไม่ต้องเทรน, การรวมโมเดล MLLM สำหรับงานสำรวจโลก และกรอบภูมิสารสนเทศประเมินความเปราะบางของโรงเรียนต่ออากาศสุดขั้ว</title>
+<link>https://thammarat-ai.github.io/geonews/posts/2026-12-24-trace-change-detection-eo-merging-school-vulnerability.html</link>
+<guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-24-trace-change-detection-eo-merging-school-vulnerability.html</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<description>เช้านี้ชวนอ่าน 3 เรื่อง: TRACE กรอบตรวจจับการเปลี่ยนแปลงแบบเปิดคำศัพท์ที่ปรับตัวตามฉากโดยไม่ต้องเทรนบน SAM 3 ตัวเดียว, การทดสอบอย่างเป็นระบบครั้งแรกของการรวมโมเดล MLLM หลายตัวให้เป็นโมเดลสำรวจโลกตัวเดียว และกรอบภูมิสารสนเทศที่ประเมินความเสี่ยงของโรงเรียนรัฐในแคว้นปัญจาบ ปากีสถาน จากความร้อนจัด ฝนหนัก น้ำท่วม และมลพิษทางอากาศฤดูหนาว</description>
+</item><item>
 <title>ข่าวดีวันนี้: LLScenes ชุดฉาก 3 มิติ 2,000 ฉากที่เอเจนต์เขียนโค้ดสร้างเอง, GaugeLock-GS รับประกันระยะคลาดเคลื่อนของ Gaussian Splatting และการตรวจความน่าเชื่อถือของ LLM-as-a-Judge</title>
 <link>https://thammarat-ai.github.io/geonews/posts/2026-12-23-llscenes-gaugelock-judge-audit.html</link>
 <guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-23-llscenes-gaugelock-judge-audit.html</guid>
