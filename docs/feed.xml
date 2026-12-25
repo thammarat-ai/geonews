@@ -5,6 +5,12 @@
 <description>ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง</description>
 <language>th</language>
 <item>
+<title>ข่าวดีวันนี้: GEOID-Land ชุดข้อมูลแผนที่สิ่งปกคลุมดินทนฤดูกาลทั่วยุโรป, UAV-MapVQA สนามทดสอบ AI อ่านแผนที่เวกเตอร์คู่ภาพโดรน และการเลือกจูนหรือหลอม SAM 3 สำหรับแบ่งส่วนพืชจากภาพไม่กี่ภาพ</title>
+<link>https://thammarat-ai.github.io/geonews/posts/2026-12-25-geoid-land-uav-mapvqa-sam3-plant-segmentation.html</link>
+<guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-25-geoid-land-uav-mapvqa-sam3-plant-segmentation.html</guid>
+<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+<description>เช้านี้ชวนอ่าน 3 เรื่อง: GEOID-Land ชุดข้อมูล Sentinel-2 ครอบคลุม 749 เมืองยุโรปพร้อมบทเรียนว่าการสุ่มฤดูตอนเทรนลดช่องว่างข้ามฤดูกาลได้เกือบหมด, UAV-MapVQA ชุดทดสอบแรกที่วัดว่าโมเดลโยงวัตถุในภาพโดรนเข้ากับเอนทิตีในแผนที่เวกเตอร์ได้แค่ไหน (มนุษย์ 94.8% เทียบกับไม่มีโมเดล zero-shot ตัวไหนเกิน 50%) และการเทียบอย่างเป็นระบบระหว่างการจูน SAM 3 กับการหลอมผลกับเครือข่ายเล็กสำหรับแบ่งส่วนพืชเมื่อมีภาพติดป้ายน้อยภาพ</description>
+</item><item>
 <title>ข่าวดีวันนี้: TRACE ตรวจจับการเปลี่ยนแปลงจากภาพดาวเทียมแบบไม่ต้องเทรน, การรวมโมเดล MLLM สำหรับงานสำรวจโลก และกรอบภูมิสารสนเทศประเมินความเปราะบางของโรงเรียนต่ออากาศสุดขั้ว</title>
 <link>https://thammarat-ai.github.io/geonews/posts/2026-12-24-trace-change-detection-eo-merging-school-vulnerability.html</link>
 <guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-24-trace-change-detection-eo-merging-school-vulnerability.html</guid>
