@@ -5,6 +5,12 @@
 <description>ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง</description>
 <language>th</language>
 <item>
+<title>ข่าวดีวันนี้: OpenMapTrust ตรวจสอบแผนที่เวกเตอร์เปิดด้วยภาพถ่ายทางอากาศ, TropiX ให้ภาพระยะใกล้สอน AI จำชนิดไม้จากภาพยอดไม้โดรน และ OpenGF-R สนามทดสอบสร้างแบบจำลองระดับพื้นดินจาก ALS</title>
+<link>https://thammarat-ai.github.io/geonews/posts/2026-12-26-openmaptrust-tropix-opengf-r.html</link>
+<guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-26-openmaptrust-tropix-opengf-r.html</guid>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<description>เช้านี้ชวนอ่าน 3 เรื่อง: OpenMapTrust กรอบประเมินคุณภาพแผนที่เปิดระดับรายวัตถุด้วยภาพถ่ายทางอากาศ 49,786 ข้อกล่าวอ้างจาก OpenStreetMap ใน 9 ประเทศ, TropiX ชุดทดสอบถ่ายทอดความรู้ข้ามสเกลให้โมเดลจำชนิดไม้ป่าเขตร้อนจากภาพยอดไม้โดรนโดยใช้ภาพระยะใกล้ช่วยตอนเทรน และ OpenGF-R สนามทดสอบแบบราสเตอร์สำหรับสร้าง DTM จากข้อมูลเลเซอร์ทางอากาศโดยตรง</description>
+</item><item>
 <title>ข่าวดีวันนี้: GEOID-Land ชุดข้อมูลแผนที่สิ่งปกคลุมดินทนฤดูกาลทั่วยุโรป, UAV-MapVQA สนามทดสอบ AI อ่านแผนที่เวกเตอร์คู่ภาพโดรน และการเลือกจูนหรือหลอม SAM 3 สำหรับแบ่งส่วนพืชจากภาพไม่กี่ภาพ</title>
 <link>https://thammarat-ai.github.io/geonews/posts/2026-12-25-geoid-land-uav-mapvqa-sam3-plant-segmentation.html</link>
 <guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-25-geoid-land-uav-mapvqa-sam3-plant-segmentation.html</guid>
