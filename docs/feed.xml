@@ -5,6 +5,12 @@
 <description>ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง</description>
 <language>th</language>
 <item>
+<title>ข่าวดีวันนี้: คู่มือเลือกวิธี interpolate พื้นผิวใน GIS, Voronoi–Thiessen polygon ตั้งแต่แผนที่อหิวาต์ถึง QGIS และชิป analog in-memory ที่ตั้งท่าลดไฟศูนย์ข้อมูลปี 2027</title>
+<link>https://thammarat-ai.github.io/geonews/posts/2026-12-27-spatial-interpolation-voronoi-analog-chips.html</link>
+<guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-27-spatial-interpolation-voronoi-analog-chips.html</guid>
+<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+<description>เช้านี้ชวนอ่าน 3 เรื่อง: Geography Realm อธิบายวิธี interpolate พื้นผิวต่อเนื่องจากสถานีตรวจวัดพร้อมตัวเลขเปรียบเทียบของ IDW, local polynomial, RBF และ ordinary kriging, การสร้าง Voronoi/Thiessen polygon ใน QGIS–ArcGIS–GRASS และข้อจำกัดที่ต้องระวัง และ IEEE Spectrum รายงานชิป analog in-memory ของ Mythic และ EnCharge AI ที่จะมาทำงาน inference ของ LLM ในปี 2027</description>
+</item><item>
 <title>ข่าวดีวันนี้: OpenMapTrust ตรวจสอบแผนที่เวกเตอร์เปิดด้วยภาพถ่ายทางอากาศ, TropiX ให้ภาพระยะใกล้สอน AI จำชนิดไม้จากภาพยอดไม้โดรน และ OpenGF-R สนามทดสอบสร้างแบบจำลองระดับพื้นดินจาก ALS</title>
 <link>https://thammarat-ai.github.io/geonews/posts/2026-12-26-openmaptrust-tropix-opengf-r.html</link>
 <guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-26-openmaptrust-tropix-opengf-r.html</guid>
