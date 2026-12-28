@@ -5,6 +5,12 @@
 <description>ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง</description>
 <language>th</language>
 <item>
+<title>ข่าวดีวันนี้: Mixture of Earths เลือกเลเยอร์ของ geo foundation model ตามงาน, GeoPlan ใช้ geometric foundation model วางแผนเส้นทาง และคู่มือ buffer ใน GIS</title>
+<link>https://thammarat-ai.github.io/geonews/posts/2026-12-28-mixture-of-earths-geoplan-gis-buffers.html</link>
+<guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-28-mixture-of-earths-geoplan-gis-buffers.html</guid>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+<description>เช้านี้ 3 เรื่อง: Mixture of Earths กรอบรวมเลเยอร์ของ geospatial foundation model ที่ให้งานปลายทางเลือกเองว่าจะดึงเลเยอร์ไหนมารวม, GeoPlan ดัดแปลง VGGT-Omega เป็นตัววางแผนเส้นทางโดยไม่ต้องเพิ่มหัววางแผน และ Geography Realm อธิบายชนิดและข้อควรระวังของ buffer ใน GIS</description>
+</item><item>
 <title>ข่าวดีวันนี้: คู่มือเลือกวิธี interpolate พื้นผิวใน GIS, Voronoi–Thiessen polygon ตั้งแต่แผนที่อหิวาต์ถึง QGIS และชิป analog in-memory ที่ตั้งท่าลดไฟศูนย์ข้อมูลปี 2027</title>
 <link>https://thammarat-ai.github.io/geonews/posts/2026-12-27-spatial-interpolation-voronoi-analog-chips.html</link>
 <guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-27-spatial-interpolation-voronoi-analog-chips.html</guid>
