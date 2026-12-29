@@ -5,6 +5,12 @@
 <description>ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง</description>
 <language>th</language>
 <item>
+<title>ข่าวดีวันนี้: ComplexLU ชุดข้อมูลแบ่งเขตการใช้ที่ดินซับซ้อน, SGDG-MRE ให้ดาวเทียมนําทางเรดาร์พยากรณ์ฝน และชิป neuromorphic ตั้งท่าลงอุปกรณ์ผู้บริโภคปี 2027</title>
+<link>https://thammarat-ai.github.io/geonews/posts/2026-12-29-complexlu-sgdg-mre-neuromorphic-edge-ai.html</link>
+<guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-29-complexlu-sgdg-mre-neuromorphic-edge-ai.html</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<description>เช้านี้ 3 เรื่อง: ComplexLU ชุดข้อมูลหลายรูปแบบที่มีทั้งมาสก์ คําอธิบาย และป้ายองค์ประกอบย่อยสําหรับแบ่งส่วนเขตการใช้ที่ดินเชิงหน้าที่, SGDG-MRE ใช้พัฒนาการเมฆจากดาวเทียมเป็นสัญญาณนําทางให้แบบจําลองเรดาร์พยากรณ์ฝน และ IEEE Spectrum ชี้ว่าชิปประมวลผลเลียนสมองจะเริ่มออกวางขายในอุปกรณ์ผู้บริโภคปี 2027</description>
+</item><item>
 <title>ข่าวดีวันนี้: Mixture of Earths เลือกเลเยอร์ของ geo foundation model ตามงาน, GeoPlan ใช้ geometric foundation model วางแผนเส้นทาง และคู่มือ buffer ใน GIS</title>
 <link>https://thammarat-ai.github.io/geonews/posts/2026-12-28-mixture-of-earths-geoplan-gis-buffers.html</link>
 <guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-28-mixture-of-earths-geoplan-gis-buffers.html</guid>
