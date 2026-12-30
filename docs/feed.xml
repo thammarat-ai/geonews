@@ -5,6 +5,12 @@
 <description>ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง</description>
 <language>th</language>
 <item>
+<title>ข่าวดีวันนี้: PHIDet ปรับหัว attention ให้จับวัตถุในภาพรีโมตเซนซิงจากตัวอย่างน้อย, GPR-Urban-VN ชุดทดสอบเรดาร์หยั่งพื้นในเมืองเขตร้อน และแผนที่พิกัดเทคโนโลยีโซลาร์ทั่วโลกเพื่อรีไซเคิล</title>
+<link>https://thammarat-ai.github.io/geonews/posts/2026-12-30-phidet-gpr-urban-vn-pv-recycling.html</link>
+<guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-30-phidet-gpr-urban-vn-pv-recycling.html</guid>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+<description>เช้านี้ 3 เรื่อง: PHIDet ใช้ผลการปิดหัว attention ทีละหัวเป็นตัวกํากับการปรับโมเดลสําหรับตรวจจับวัตถุในภาพรีโมตเซนซิงแบบตัวอย่างน้อย, GPR-Urban-VN ชุดข้อมูลเรดาร์หยั่งพื้นสองความถี่พร้อมป้ายระดับวัตถุและความลึกในเมืองเขตร้อน และแผนที่ระดับโรงไฟฟ้าทั่วโลกที่แยกตามเทคโนโลยีแผงโซลาร์เพื่อวางแผนรีไซเคิล</description>
+</item><item>
 <title>ข่าวดีวันนี้: ComplexLU ชุดข้อมูลแบ่งเขตการใช้ที่ดินซับซ้อน, SGDG-MRE ให้ดาวเทียมนําทางเรดาร์พยากรณ์ฝน และชิป neuromorphic ตั้งท่าลงอุปกรณ์ผู้บริโภคปี 2027</title>
 <link>https://thammarat-ai.github.io/geonews/posts/2026-12-29-complexlu-sgdg-mre-neuromorphic-edge-ai.html</link>
 <guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-29-complexlu-sgdg-mre-neuromorphic-edge-ai.html</guid>
