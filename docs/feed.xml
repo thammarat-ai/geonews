@@ -5,6 +5,12 @@
 <description>ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง</description>
 <language>th</language>
 <item>
+<title>ข่าวดีวันนี้: SlumMapVisionBR ชุดข้อมูลเปิดแผนที่ชุมชนแออัดบราซิล, Landsat-LeJEPA สร้างตัวแทนภาพ Landsat ให้สม่ำเสมอข้ามสี่ทศวรรษ และ RARE ช่วยแผนที่ความสูงป่าชี้ NFI วัดต้นไม้ต่ำเกินจริงบนพื้นที่ลาดชัน</title>
+<link>https://thammarat-ai.github.io/geonews/posts/2026-12-31-slummapvisionbr-landsat-lejepa-canopy-height.html</link>
+<guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-31-slummapvisionbr-landsat-lejepa-canopy-height.html</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<description>เช้านี้ 3 เรื่อง: SlumMapVisionBR ชุดข้อมูลภาพดาวเทียมความละเอียดปานกลางของกว่า 100 เทศบาลในบราซิลพร้อมป้ายชุมชนแออัด, Landsat-LeJEPA แปลงภาพ Landsat เป็นตัวแทนระดับพิกเซลที่สม่ำเสมอตามเวลาถึงปี 1984-2023 บนคาบสมุทรเกาหลี และวิธี RARE ที่แก้ปัญหาภาพความสูงป่าอิ่มตัวในหางการกระจาย และชี้ว่า NFI วัดความสูงต้นไม้ต่ำไปบนพื้นที่ลาดชัน</description>
+</item><item>
 <title>ข่าวดีวันนี้: PHIDet ปรับหัว attention ให้จับวัตถุในภาพรีโมตเซนซิงจากตัวอย่างน้อย, GPR-Urban-VN ชุดทดสอบเรดาร์หยั่งพื้นในเมืองเขตร้อน และแผนที่พิกัดเทคโนโลยีโซลาร์ทั่วโลกเพื่อรีไซเคิล</title>
 <link>https://thammarat-ai.github.io/geonews/posts/2026-12-30-phidet-gpr-urban-vn-pv-recycling.html</link>
 <guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-30-phidet-gpr-urban-vn-pv-recycling.html</guid>
