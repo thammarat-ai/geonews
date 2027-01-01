@@ -5,6 +5,12 @@
 <description>ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง</description>
 <language>th</language>
 <item>
+<title>ข่าวดีวันนี้: หุ่นยนต์สำรวจดวงจันทร์หาตำแหน่งจากแนวระดับเส้นทางของตัวเอง, PIF รวมภาพแพลงก์ตอนข้ามเครื่องมือให้เป็นมาตรฐานเดียว และ Nearest Neighbor Analysis ใน GIS แบบอินเทอร์แอกทีฟ</title>
+<link>https://thammarat-ai.github.io/geonews/posts/2027-01-01-lunar-rover-localization-plankton-imaging-format-nearest-neighbor.html</link>
+<guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2027-01-01-lunar-rover-localization-plankton-imaging-format-nearest-neighbor.html</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<description>เช้านี้ 3 เรื่อง: วิธีให้หุ่นยนต์บนดวงจันทร์กู้ตำแหน่งจากแนวระดับความสูงของเส้นทางที่ขับ ประกอบกับภาพโลกเพื่อบอกทิศและละติจูด, Plankton Imaging Format มาตรฐานไฟล์และ metadata หนึ่งเดียวสำหรับภาพสิ่งมีชีวิตขนาดเล็กจากทะเลและน้ำจืด และ Nearest Neighbor Analysis วัดรูปแบบการกระจายของจุดพร้อมแบบฝึกหัดแบบอินเทอร์แอกทีฟจาก Geography Realm</description>
+</item><item>
 <title>ข่าวดีวันนี้: SlumMapVisionBR ชุดข้อมูลเปิดแผนที่ชุมชนแออัดบราซิล, Landsat-LeJEPA สร้างตัวแทนภาพ Landsat ให้สม่ำเสมอข้ามสี่ทศวรรษ และ RARE ช่วยแผนที่ความสูงป่าชี้ NFI วัดต้นไม้ต่ำเกินจริงบนพื้นที่ลาดชัน</title>
 <link>https://thammarat-ai.github.io/geonews/posts/2026-12-31-slummapvisionbr-landsat-lejepa-canopy-height.html</link>
 <guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2026-12-31-slummapvisionbr-landsat-lejepa-canopy-height.html</guid>
