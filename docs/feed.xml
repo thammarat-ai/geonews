@@ -5,6 +5,12 @@
 <description>ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง</description>
 <language>th</language>
 <item>
+<title>ข่าวดีวันนี้: เอเจนต์ AI ตรวจคุณภาพข้อมูลเซนเซอร์ภาคสนาม, แยกเส้นไฟฟ้าจาก LiDAR อากาศยานบนข้อมูลรบกวน และให้ VLM ช่วยออกแบบสีแผนที่ให้เครื่องอ่าน</title>
+<link>https://thammarat-ai.github.io/geonews/posts/2027-01-02-agentic-qc-insitu-powerline-lidar-map-color-encodings.html</link>
+<guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2027-01-02-agentic-qc-insitu-powerline-lidar-map-color-encodings.html</guid>
+<pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+<description>เช้านี้ 3 เรื่อง: ระบบควบคุมคุณภาพข้อมูลสองขั้นที่ให้เอเจนต์ vision-language ตรวจกราฟวินิจฉัย ร่วมกับ detector แบบตั้งกฎ, กรอบงานแยกลำดับชั้นเสาไฟฟ้าและตัวนำจาก LiDAR อากาศยานที่ทนข้อมูลเสื่อม และ Bayesian optimization ที่ใช้ผลอ่านแผนที่ของ VLM สี่ตัวออกแบบชุดสี choropleth แบบลำดับขั้น</description>
+</item><item>
 <title>ข่าวดีวันนี้: หุ่นยนต์สำรวจดวงจันทร์หาตำแหน่งจากแนวระดับเส้นทางของตัวเอง, PIF รวมภาพแพลงก์ตอนข้ามเครื่องมือให้เป็นมาตรฐานเดียว และ Nearest Neighbor Analysis ใน GIS แบบอินเทอร์แอกทีฟ</title>
 <link>https://thammarat-ai.github.io/geonews/posts/2027-01-01-lunar-rover-localization-plankton-imaging-format-nearest-neighbor.html</link>
 <guid isPermaLink="true">https://thammarat-ai.github.io/geonews/posts/2027-01-01-lunar-rover-localization-plankton-imaging-format-nearest-neighbor.html</guid>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ข่าวดีวันนี้: เอเจนต์ AI ตรวจคุณภาพข้อมูลเซนเซอร์ภาคสนาม, แยกเส้นไฟฟ้าจาก LiDAR อากาศยานบนข้อมูลรบกวน และให้ VLM ช่วยออกแบบสีแผนที่ให้เครื่องอ่าน</title>
+<meta name="description" content="ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง">
+<meta property="og:title" content="ข่าวดีวันนี้: เอเจนต์ AI ตรวจคุณภาพข้อมูลเซนเซอร์ภาคสนาม, แยกเส้นไฟฟ้าจาก LiDAR อากาศยานบนข้อมูลรบกวน และให้ VLM ช่วยออกแบบสีแผนที่ให้เครื่องอ่าน">
+<meta property="og:description" content="ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง">
+<link rel="alternate" type="application/rss+xml" title="Geonews — ข่าวดีวันละข่าว" href="../feed.xml">
+<style>:root { --bg:#0d1117; --panel:#161b22; --line:#30363d; --fg:#c9d1d9; --muted:#8b949e; --accent:#2E90FA; --title:#e6edf3; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font: 17px/1.7 -apple-system, "Segoe UI", "Noto Sans Thai", "Sarabun", sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 820px; margin: 0 auto; padding: 28px 20px 64px; }
+header.site { border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 28px; }
+header.site h1 { margin: 0 0 6px; font-size: 30px; color: var(--title); letter-spacing: -.2px; }
+header.site p { margin: 0; color: var(--muted); }
+nav a { margin-right: 14px; font-size: 14px; color: var(--muted); }
+nav { margin-top: 10px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin: 0 0 18px; }
+.card h2 { margin: 0 0 6px; font-size: 21px; line-height: 1.4; }
+.card h2 a { color: var(--title); }
+.meta { color: var(--muted); font-size: 13.5px; margin-bottom: 8px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.tag { font-size: 12px; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.t-cs { color:#79c0ff; border-color:#1f4a7a; }
+.t-gis { color:#7ee787; border-color:#1d5227; }
+.t-geoai { color:#d2a8ff; border-color:#4a2d78; }
+.t-rs { color:#ffa657; border-color:#6b3c12; }
+article.post h1 { color: var(--title); font-size: 28px; line-height: 1.35; margin: 0 0 6px; }
+article.post h2 { color: var(--title); font-size: 21px; margin-top: 30px; }
+article.post h3 { color: var(--title); font-size: 18px; }
+article.post blockquote { margin: 14px 0; padding: 8px 16px; border-left: 3px solid var(--accent); background: #11161d; border-radius: 0 8px 8px 0; }
+article.post code { background:#1f242c; padding:1px 5px; border-radius:4px; font-size:.92em; }
+.sources { margin-top: 34px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 14.5px; }
+.sources h3 { margin: 0 0 8px; color: var(--title); }
+.sources ol { margin: 0; padding-left: 20px; }
+.sources li { margin-bottom: 4px; }
+footer.site { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+@media (max-width: 600px) { .wrap { padding: 20px 14px 48px; } header.site h1 { font-size: 26px; } }</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+<h1><a href="../index.html" style="color:inherit">🌏 Geonews — ข่าวดีวันละข่าว</a></h1>
+<p>ข่าวดีจากโลก Computer Science · GIS · GeoAI คัดมาแล้ววันละเรื่อง</p>
+<nav><a href="../index.html">หน้าแรก</a><a href="../feed.xml">RSS</a><a href="https://github.com/thammarat-ai/geonews">GitHub</a></nav>
+</header>
+<main><article class="post">
+<div class="meta">2027-01-02 · <a href="../index.html">← กลับหน้าแรก</a></div>
+<h1>ข่าวดีวันนี้: เอเจนต์ AI ตรวจคุณภาพข้อมูลเซนเซอร์ภาคสนาม, แยกเส้นไฟฟ้าจาก LiDAR อากาศยานบนข้อมูลรบกวน และให้ VLM ช่วยออกแบบสีแผนที่ให้เครื่องอ่าน</h1>
+<div class="tags"><span class="tag t-geoai">GeoAI</span><span class="tag t-gis">GIS</span><span class="tag t-rs">Remote Sensing</span><span class="tag t-cs">CS</span></div>
+<p class="meta">เช้านี้ 3 เรื่อง: ระบบควบคุมคุณภาพข้อมูลสองขั้นที่ให้เอเจนต์ vision-language ตรวจกราฟวินิจฉัย ร่วมกับ detector แบบตั้งกฎ, กรอบงานแยกลำดับชั้นเสาไฟฟ้าและตัวนำจาก LiDAR อากาศยานที่ทนข้อมูลเสื่อม และ Bayesian optimization ที่ใช้ผลอ่านแผนที่ของ VLM สี่ตัวออกแบบชุดสี choropleth แบบลำดับขั้น</p>
+<p>วันเสาร์ที่ 2 มกราคม 2570 ฟีด arXiv cs.CV มีรายการใหม่รอบวันที่ 31 ธันวาคม 2026 (Geospatial World ยังตอบ HTTP 500 เช่นเดิม) พี่เป็ดเลือกสามเรื่องที่ครบทั้งข้อมูลภาคสนาม ภาพถ่าย LiDAR และการทำแผนที่ ได้แก่ ระบบตรวจคุณภาพข้อมูลอนุกรมเวลาจากสถานีเซนเซอร์ทั่วโลกโดยให้เอเจนต์ vision-language ตรวจกราฟวินิจฉัย, กรอบงานแยกเสาและสายไฟฟ้าจากภาพ LiDAR อากาศยานเพื่อสร้างทะเบียนทรัพย์สิน และงานวิจัยที่ให้ VLM เป็นผู้อ่านแผนที่แล้วป้อนผลกลับมาปรับชุดสี choropleth ทั้งสามเรื่องเปิดอ่านบทคัดย่อฉบับเต็มจากหน้าบทของ arXiv</p>
+<h2>1. เอเจนต์ VLM ตรวจคุณภาพข้อมูลเซนเซอร์ภาคสนามแบบ zero-shot</h2>
+<p>เครือข่ายเซนเซอร์วัดใน situ ทั่วโลกเป็นแหล่งข้อมูลหลักของการจำลองสิ่งแวดล้อมและการพยากรณ์ แต่บันทึกจากสถานีมักมีข้อบกพร่องหลายแบบปนกัน จึงต้องผ่านการตรวจสอบและทำความสะอาดข้อมูลก่อนใช้เสมอ ทีมของ Patrick Ebel, Oleg Zlydenko, Amitay Sicherman, Justin Ginnetti, Frederik Kratzert, Grey Nearing และคณะอีก 7 คน (arXiv:2612.50152, ส่งเมื่อ 31 ธันวาคม 2026) จึงเสนอไปป์ไลน์แบบไม่มี supervised label (unsupervised) สองขั้นตอนสำหรับการควบคุมคุณภาพอัตโนมัติของอนุกรมเวลาภูมิสารสนเทศ</p>
+<p>ขั้นแรกใช้ detector แบบตั้งกฎ (programmatic detectors) ที่แยกเป็นโมดูลและตีความได้ ทำหน้าที่ติดธงจุดที่น่าสงสัยว่าเป็นความผิดปกติ ส่วนขั้นที่สองให้ ensemble ของเอเจนต์ vision-language เปิดดูกราฟวินิจฉัย (diagnostic plots) แล้วจำแนกผู้ต้องสงสัยแต่ละรายการเป็นสามกลุ่ม คือ ความเสียหายของเซนเซอร์, ค่าสุดขีดทางกายภาพจริง หรือความผันผวนปกติ โดยทำงานแบบ zero-shot</p>
+<p>เพื่อยืนยันการตัดสินของตัวเอง เอเจนต์ยังเข้าถึง metadata ของสถานีได้เอง และเรียกใช้เครื่องมือค้นหาข้อมูลที่เกี่ยวข้องได้อัตโนมัติ ทั้งข้อมูล reanalysis บรรยากาศ, ข้อมูลแจ้งเตือนภัย, catalog เหตุการณ์ และ web search</p>
+<p>ทีมประเมินไปป์ไลน์เทียบกับคำตัดสินของผู้เชี่ยวชาญในชุดข้อมูลสามชุดที่ติดป้ายโดยผู้เชี่ยวชาญ ครอบคลุมสมุทรศาสตร์และอุทกศาสตร์ ได้แก่ มาตรวัดน้ำขึ้นน้ำลงทั่วโลกแบบเรียลไทม์ที่ความละเอียด 1 นาที, บันทึกสถานีวัดน้ำแม่น้ำระดับภูมิภาคที่ความละเอียด 15 นาที และคลังข้อมูลระดับน้ำทะเลรายชั่วโมงหลายทศวรรษทั่วโลก</p>
+<p>ผลลัพธ์ปลายทางคือได้ค่า F1 ระหว่าง 0.71 ถึง 0.93 และลดอัตรา false positive ได้ 87.1% ถึง 97.3% โดยแลกกับ true positive ที่ลดลงเล็กน้อย ขณะที่เอเจนต์ยังคงจับ artifact ที่ผู้เชี่ยวชาญระบุไว้ได้ 88.0% ถึง 98.5% และในฐานะผลพลอยได้จากการจำแนกค่าผิดปกติ ไปป์ไลน์ยังรวบรวมฐานข้อมูลช่วงเวลาที่เชื่อมโยงกับเหตุการณ์ค่าสุดขีดทางกายภาพจริงในแต่ละชุดข้อมูลไว้ด้วย</p>
+<p>สำหรับคนทำงานด้าน GeoAI และงานข้อมูลสภาพอากาศ เรื่องนี้น่าสนใจตรงที่แยกงานสองชนิดออกจากกัน คือ detector ตั้งกฎที่โปร่งใสสำหรับคัดกรองปริมาณมาก และเอเจนต์ VLM ที่ตัดสินเชิงบริบทพร้อมตรวจสอบข้ามแหล่งข้อมูลได้</p>
+<p>_Links: <a href="https://arxiv.org/abs/2612.50152" rel="noopener" target="_blank">arXiv: Agentic Data Quality Control for Geospatial In-Situ Time Series</a>_</p>
+<h2>2. แยกเสาและสายไฟฟ้าจาก LiDAR อากาศยานให้เป็นทะเบียนทรัพย์สินรายตัวนำ</h2>
+<p>LiDAR อากาศยานเป็นเซนเซอร์มาตรฐานสำหรับสำรวจโครงข่ายไฟฟ้าเหนือศีรษะ แต่การแปลงผลสำรวจเป็นบันทึกทรัพย์สินดิจิทัลรายเสาและรายตัวนำยังต้องทำมือและใช้เวลามาก ทีมของ Anuja Saini, Rishabh Jain และ Vishal Jain (arXiv:2612.50060, ส่งเมื่อ 31 ธันวาคม 2026) จึงเสนอกรอบงานปลายทางต่อปลายทางที่เปลี่ยนผลสำรวจ LiDAR อากาศยาน ทั้งแบบดิบหรือแบบที่จำแนกประเภทมาแล้ว ให้เป็นบันทึกทรัพย์สินโครงข่ายไฟฟ้าเชิงโครงสร้างรายเสาและรายตัวนำ</p>
+<p>หัวใจของการสร้างโครงสร้างเครือข่ายคือ ResUNet-FPN แบบสองหัว (dual-head) ที่ประมวลผลช่อง DSM แบบ raster สี่ช่องในรอบ forward เดียว โดยสองช่องขึ้นกับคลาสและสองช่องไม่ขึ้นกับคลาส กลไกกำกับเพิ่มเติมคือ ClassificationChannelDropout ซึ่งเป็นรูปแบบการปิดข้อมูล (masking) ตามความหมายของคลาสที่บังคับให้ encoder ยึดเส้นทางที่ไม่ขึ้นกับการจำแนกประเภทไว้</p>
+<p>ผู้เขียนรายงานว่า mask นี้ช่วยเพิ่มการตรวจจับเสาได้ 7.1% เทียบกับโมเดลเดียวกันที่ไม่มี mask บนอินพุตที่เสื่อมคุณภาพ โดยไม่วัดค่าใช้จ่ายที่เพิ่มขึ้นบนอินพุตสะอาด</p>
+<p>เมื่อได้ช่วงเสาคู่ (span) แต่ละช่วงแล้ว การแยกตัวนำแต่ละเส้นทำโดยผสมสองวิธี คือ segmenter แบบ PointNet ที่ฝึกด้วยช่วงเสาสังเคราะห์ล้วน กับไปป์ไลน์เชิงเรขาคณิตที่ไม่ต้องฝึก (จัดแนวด้วย PCA, ยืดเส้นโค้ง catenary ให้ตรง และ HDBSCAN) แล้วให้ mixture-of-experts gate เป็นตัวเลือกว่าจะใช้ผลจากทางไหน</p>
+<p>จากนั้นจึง fit เส้น catenary ต่อเนื่องกับจุดที่กำหนดให้แต่ละตัวนำ ทำให้ดึงค่าเช่น ความสูงจุดปลาย, ระยะหย่อน (sag), ระยะพ้น (clearance), ความยาว และระยะห่างระหว่างสาย เป็นคิวรีบรรทัดเดียวได้ ภายในคลังข้อมูล LiDAR อากาศยานที่มีความหนาแน่น 0.4 ถึง 193 จุดต่อตารางเมตร ตั้งแต่ข้อมูลสะอาดจนถึงเสื่อมคุณภาพ ระบบให้ PDet ไม่ต่ำกว่า 0.91 (IoU การตรวจจับเสา), WCLD ไม่ต่ำกว่า 0.92 (คะแนนการตรวจจับตัวนำ) และความแม่นยำรายจุดของการกำหนดตัวนำถึง 99.8% ภายใต้ consensus gating โดยมี MAE 12 ถึง 18 เซนติเมตรสำหรับคุณลักษณะจุดปลายและระยะหย่อน</p>
+<p>ข้อคิดสำหรับคนทำงานด้าน LiDAR และ GIS คือการออกแบบให้โมเดลทนต่อความหนาแน่นจุดที่ต่างกันมาก และแยกขั้นตอนที่ได้จากข้อมูลสังเคราะห์ออกจากขั้นตอนเชิงเรขาคณิตที่ไม่ต้องฝึก ทำให้ยังได้ผลแม้ข้อมูลจำแนกประเภทมาไม่สมบูรณ์</p>
+<p>_Links: <a href="https://arxiv.org/abs/2612.50060" rel="noopener" target="_blank">arXiv: Robust Utility Networks Registration with Powerline Segmentation on Noisy Point Clouds</a>_</p>
+<h2>3. ให้ VLM ช่วยออกแบบชุดสี choropleth สำหรับการอ่านแผนที่ของเครื่อง</h2>
+<p>การออกแบบสีแผนที่เดิมยึดการรับรู้ของมนุษย์เป็นหลัก แต่เมื่อเครื่องเริ่มอ่านแผนที่มากขึ้น คำถามคือเครื่องช่วยออกแบบสีให้ตัวเองได้หรือไม่ ทีมของ Chengyun Zhou, Yonghe Sun, Hua Liao, Wenjia Xu, Kaichun Zhou, Mengjie Zhou, Weihua Dong และ Zhiwei Wei (arXiv:2612.49971, ส่งเมื่อ 31 ธันวาคม 2026) จึงพัฒนากรอบงานแบบ closed-loop ที่ใช้ผลการอ่านแผนที่ของ vision-language model (VLM) ป้อนกลับมาปรับจานสี choropleth แบบลำดับขั้น (sequential)</p>
+<p>ระเบียบวิธีคือใช้ Bayesian optimization นำทางโดย VLM สี่ตัว เพื่อปรับค่าความสว่าง (lightness) ของสี่คลาสในสามเฉดสี (hue) โดยตรึงความอิ่มสี (chroma) ไว้ ผลคือชุดจานสี Top-25 สุดท้ายทำคะแนนได้ดีกว่าชุด Top-25 เริ่มต้น 7.74 ถึง 8.01 เปอร์เซ็นต์พอยต์ โดยช่วงความสว่างมัธยฐาน (median lightness span) ครอบคลุม 95.9% ถึง 97.5% ของช่วงที่เป็นไปได้ และการจัดสรรความเปรียบต่าง (contrast) ต่างกันไปตามเฉดสีและโมเดล</p>
+<p>เมื่อทดสอบกับแผนที่อิสระ 100 แผนที่ จานสีที่เรียนรู้ได้ให้ความแม่นยำต่างจาก ColorBrewer แบบ Purples, YlGn และ GnBu อยู่ที่ +1.01, -1.14 และ -3.74 เปอร์เซ็นต์พอยต์ตามลำดับ แม้ค่าความสว่างจัดวางต่างจากแบบดั้งเดิมและมีรูปแบบผลลัพธ์เฉพาะตามงาน</p>
+<p>ข้อสรุปของผู้เขียนคือการป้อนผลการอ่านของเครื่องกลับมาช่วยออกแบบสีเป็นทางไปสู่การค้นหาการเข้ารหัสสีแผนที่ทางเลือกที่อยู่นอกเหนือการออกแบบเพื่อมนุษย์ สำหรับคนทำงานด้าน cartography และ GeoAI เรื่องนี้เป็นมุมมองใหม่ว่าการอ่านแผนที่ของโมเดล vision-language อาจกลายเป็นเกณฑ์ออกแบบแผนที่ได้อีกชั้นหนึ่ง</p>
+<p>_Links: <a href="https://arxiv.org/abs/2612.49971" rel="noopener" target="_blank">arXiv: Discovering Sequential Color Encodings for Machine Map Reading through Vision-Language Model Feedback</a>_</p>
+<div class="sources"><h3>แหล่งที่มา</h3><ol><li><a href="https://arxiv.org/abs/2612.50152" rel="noopener" target="_blank">Agentic Data Quality Control for Geospatial In-Situ Time Series</a> — <span class="meta">arXiv cs.CV</span></li><li><a href="https://arxiv.org/abs/2612.50060" rel="noopener" target="_blank">Robust Utility Networks Registration with Powerline Segmentation on Noisy Point Clouds</a> — <span class="meta">arXiv cs.CV</span></li><li><a href="https://arxiv.org/abs/2612.49971" rel="noopener" target="_blank">Discovering Sequential Color Encodings for Machine Map Reading through Vision-Language Model Feedback</a> — <span class="meta">arXiv cs.CV</span></li></ol></div>
+</article></main>
+<footer class="site">By Thammarat Thamma · สร้างอัตโนมัติทุกวันโดยพี่เป็ด (WARROOM) · เนื้อหาคัดจากแหล่งข่าวสาธารณะ พร้อมลิงก์ต้นฉบับทุกเรื่อง</footer>
+</div>
+</body>
+</html>
